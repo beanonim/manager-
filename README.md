@@ -79,19 +79,19 @@ Steam-менеджер (импорт, вход).
 📂 Структура
 text
 manager/
-├── main.py               # Главное меню
-├── ui/                   # Градиенты, шрифты, инпут (стиль lightwave)
-├── accounts/             # Загрузка и выбор аккаунтов
-├── osint/                # Единый OSINT-модуль
-├── funstat/              # OCR, фарм, капча
-├── freedeepseek/         # Node.js прокси + Python обертка
-├── bestreport/           # SMTP/Telethon жалобщик
-├── username_picker/      # Подбор ников
-├── trust/                # Прокачка аккаунтов
-├── proxyman/             # Проверка прокси
-├── session_check/        # Валидатор сессий
-├── steam/                # Steam-менеджер
-├── session_creator/      # Создание новых .session
+├── main.py              
+├── ui/                   
+├── accounts/            
+├── osint/               
+├── funstat/             
+├── freedeepseek/      
+├── bestreport/          
+├── username_picker/     
+├── trust/             
+├── proxyman/            
+├── session_check/
+├── steam/                
+├── session_creator/ 
 └── ...                   # reporting, messaging, profile
 ⚠️ Disclaimer
 Проект создан исключительно в образовательных целях. Автор не несет ответственности за использование предоставленного кода в противоправных действиях. Используйте только на свой страх и риск.
