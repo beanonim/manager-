@@ -12,7 +12,7 @@
 Запусти один скрипт — он поставит зависимости (`pip`), проверит наличие `Tesseract OCR` (для FunStat) и откроет меню.
 
 ```bash
-git clone https://github.com/твой_ник/manager.git
+git clone https://github.com/beanonim/manager.git
 cd manager
 python auto_download.py
 Ручная установка
